@@ -5,12 +5,12 @@ title: "QMA-completeness of uniform Heisenberg chains with vanishing field pertu
 authors:
   - family-names: Peng
     given-names: Qian
-    email: zxcipo753@gmail.com
+    email: qianpeng@student.unimelb.edu.au
     orcid: "https://orcid.org/0009-0009-2486-2485"
   - family-names: Wu
     given-names: Peiwei
     orcid: "https://orcid.org/0009-0008-3096-1669"
-version: "v1.0.0"
+version: "v1.0.1"
 date-released: "2026-12-26"
 repository-code: "https://github.com/zxcipo753/qma-completeness-uniform-1d-heisenberg-vanishing-fields"
 license: MIT
@@ -28,7 +28,7 @@ preferred-citation:
   authors:
     - family-names: Peng
       given-names: Qian
-      email: zxcipo753@gmail.com
+      email: qianpeng@student.unimelb.edu.au
       orcid: "https://orcid.org/0009-0009-2486-2485"
     - family-names: Wu
       given-names: Peiwei
@@ -36,6 +36,6 @@ preferred-citation:
   year: 2026
   month: 12
   date-released: "2026-12-26"
-  version: "v1.0.0"
+  version: "v1.0.1"
   url: "https://github.com/zxcipo753/qma-completeness-uniform-1d-heisenberg-vanishing-fields"
   license: CC-BY-4.0

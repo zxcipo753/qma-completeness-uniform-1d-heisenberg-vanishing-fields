@@ -3,7 +3,7 @@
   "upload_type": "publication",
   "publication_type": "preprint",
   "publication_date": "2026-12-26",
-  "version": "v1.0.0",
+  "version": "v1.0.1",
   "creators": [
     {
       "name": "Peng, Qian",
@@ -14,7 +14,7 @@
       "orcid": "0009-0008-3096-1669"
     }
   ],
-  "description": "<p>We prove QMA-completeness of estimating the total ground energy of an explicitly specified open chain of N qubits with the same isotropic Heisenberg interaction on every bond. The exchange sign is fixed in advance and the promise gap is inverse polynomial in N.</p><p>For every fixed rational 0 &lt; η ≤ 2, all local fields can be confined to a Euclidean ball of radius N<sup>−2+η</sup>. In Pauli units the center is zero for ferromagnetic exchange and (0, 0, −4) for antiferromagnetic exchange. Thus a field norm bound of five suffices for either sign.</p><p>We also prove QMA-completeness for uniform negative XY exchange with polynomially bounded vector fields. A two-spin ground space represents different planes of Pauli operators on its two ends. In the Heisenberg simulation, a determinant identity bounds adjacent occupation quadratically in the transmission between logical sites, and an operator comparison controls the complementary space at all particle numbers.</p>",
+  "description": "<p>We prove QMA-completeness of estimating the total ground energy of an explicitly specified open chain of N qubits with the same isotropic Heisenberg interaction on every bond. The exchange sign is fixed in advance and the promise gap is inverse polynomial in N.</p><p>For every fixed rational 0 &lt; η ≤ 2, all local fields can be confined to a Euclidean ball of radius N<sup>−2+η</sup>. In Pauli units the center is zero for ferromagnetic exchange and (0, 0, −4) for antiferromagnetic exchange. Thus a field norm bound of five suffices for either sign.</p><p>We also prove QMA-completeness for uniform negative XY exchange with polynomially bounded vector fields. A two-spin ground space represents different planes of Pauli operators on its two ends. In the Heisenberg simulation, a determinant identity bounds adjacent occupation quadratically in the transmission between logical sites, and an operator comparison controls the complementary space at all particle numbers.</p><p>Version 1.0.1 updates the corresponding email to the canonical address and adds a partial Stage-1 Lean 4 formalization companion archive (<code>heisenberg-uniform-qma-lean4-v101.tar.gz</code>) verifying 96 algebraic, combinatorial, and structural root theorems with zero <code>sorry</code> and standard axioms only; the complete analytic proof remains in the manuscript.</p>",
   "access_right": "open",
   "license": "cc-by-4.0",
   "keywords": [

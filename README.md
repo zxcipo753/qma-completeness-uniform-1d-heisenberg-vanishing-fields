@@ -1,6 +1,6 @@
 # QMA-completeness of uniform Heisenberg chains with vanishing field perturbations
 
-**Qian Peng** (corresponding author, [zxcipo753@gmail.com](mailto:zxcipo753@gmail.com)) and **Peiwei Wu**  
+**Qian Peng** (corresponding author, [qianpeng@student.unimelb.edu.au](mailto:qianpeng@student.unimelb.edu.au)) and **Peiwei Wu**  
 Preprint · December 26, 2026
 
 [Paper](main.pdf) · [LaTeX source](main.tex) · [Exact checks](verify.py) · [Citation](CITATION.cff) · [Repository](https://github.com/zxcipo753/qma-completeness-uniform-1d-heisenberg-vanishing-fields)
@@ -68,3 +68,7 @@ The proof of the uniform bounds, the treatment of arbitrary overlaps and particl
 Qian Peng and Peiwei Wu. *QMA-completeness of uniform Heisenberg chains with vanishing field perturbations*. Preprint, December 26, 2026. See [CITATION.cff](CITATION.cff) for machine-readable citation data.
 
 The [license file](LICENSE) contains CC BY 4.0 for the manuscript and documentation and the MIT License for the verifier.
+
+## Lean 4 Companion Archive (`v1.0.1`)
+
+`heisenberg-uniform-qma-lean4-v101.tar.gz` provides a partial Stage-1 Lean 4 formalization archive covering 96 verified structural root theorems (zero `sorry`, standard axioms only); the complete analytic proof remains in `main.tex` / `main.pdf`.
